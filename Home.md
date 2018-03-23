@@ -2,5 +2,5 @@
 Minecraft Script Documentation
 ==============================
 
-[English documentation](en)
+[English documentation](en) |
 [Deutsche Dokumentation](de)
